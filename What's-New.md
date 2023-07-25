@@ -1,3 +1,13 @@
+### Version 1.6.32
+
++ [NEW] Support Windows 11 build 10.0.22631.2050 
++ [NEW] Support Windows 11 build 10.0.25905.1000 
+
+### Version 1.5.30
+
++[NEW] Support Windows 11 Build 10.0.25267 (Insider/DEV builds)
++[UPDATE] UI mirror adjustments
+
 ### Version 1.4.25
 
 + [NEW] Support Windows 11 build 10.0.22561
