@@ -1,3 +1,8 @@
+### Version 1.7.36
+
++ [NEW] Support Windows 11 build 10.0.22631.2915
++ [NEW] Support Windows 11 build 10.0.22621.3078
+
 ### Version 1.6.32
 
 + [NEW] Support Windows 11 build 10.0.22631.2050 
